@@ -1,0 +1,64 @@
+{
+  "name": "ixludatech-pdf-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A modern, feature-rich RAG chatbot by iXludaTech that lets you chat with your PDF documents using Next.js, LangChain, OpenAI and Pinecone.",
+  "author": "iXludaTech",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit",
+    "format": "prettier --ignore-path .gitignore \"**/*.+(ts|tsx)\" --write",
+    "ingest": "tsx scripts/ingest-data.ts"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.43",
+    "@langchain/core": "^1.2.8",
+    "@langchain/openai": "^1.5.8",
+    "@langchain/pinecone": "^1.0.3",
+    "@langchain/textsplitters": "^1.0.1",
+    "@pinecone-database/pinecone": "^5.1.2",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.4.2",
+    "langchain": "^1.5.9",
+    "lucide-react": "^1.31.0",
+    "next": "^16.3.1",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-markdown": "^10.1.0",
+    "tailwind-merge": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.3.1",
+    "postcss": "^8.5.0",
+    "prettier": "^3.9.6",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.12",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "rag",
+    "pdf",
+    "gpt-4",
+    "openai",
+    "langchain",
+    "pinecone",
+    "nextjs",
+    "ixludatech"
+  ]
+}
